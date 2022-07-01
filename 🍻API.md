@@ -1,5 +1,5 @@
 <details>
-<summary>Beer 상세정보 조회 API</summary>
+<summary><b>Beer 상세정보 조회 API</b></summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 ### Input
