@@ -2,12 +2,12 @@
 <summary><b>Beer 상세정보 조회 API</b></summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
-### Input
+
+**Input**
 
 <img width="1427" alt="Untitled" src="https://user-images.githubusercontent.com/59888684/176911170-0eed6de6-7283-4d4e-88a3-9b039fe28f21.png">
 
-
-### Output
+**Output**
 
 ```json
 {
