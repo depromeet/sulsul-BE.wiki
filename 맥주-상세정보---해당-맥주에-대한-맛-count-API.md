@@ -1,3 +1,5 @@
+`/api/v1/flavors/{beerId}`
+
 ![image](https://user-images.githubusercontent.com/53744363/176908028-90047c1a-cc45-41e9-82cd-2c199cd5a96e.png)
 
 ### Input
