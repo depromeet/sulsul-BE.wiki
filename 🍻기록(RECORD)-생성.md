@@ -1,3 +1,5 @@
+## Input
+
 ```
 POST /api/v1/records HTTP/1.1
 Host: localhost:8080
