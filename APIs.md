@@ -28,8 +28,6 @@
 * [전체 level 정보 조회 API](https://github.com/depromeet/sulsul-BE/wiki/%EC%A0%84%EC%B2%B4-level-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C-API)
 * [사용자 정보 조회](https://github.com/depromeet/sulsul-BE/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 
-https://github.com/depromeet/sulsul-BE/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8
-
 ### COUNTRY
 * [국가(Country) 전체 조회 API](https://github.com/depromeet/sulsul-BE/wiki/%EA%B5%AD%EA%B0%80(Country)-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C-API)
 
