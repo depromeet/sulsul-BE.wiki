@@ -1,8 +1,8 @@
 ## Input
 
 ```
-POST /api/v1/records HTTP/1.1
-Host: localhost:8080
+POST 
+/api/v1/records HTTP/1.1
 Content-Type: application/json
 Content-Length: 206
 
